@@ -21,20 +21,32 @@
 <main><div class="wrap">
 <div class="blk" data-l="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="meta">Son güncelleme: 5 Aralık 2026</p>
-<p class="lead">MotoLife (“Oyun”), Android için geliştirilmiş bir motosiklet sürüş oyunudur. Oyunda hesap, giriş veya kayıt yoktur ve oyunun kendi sunucusu bulunmaz. Bu politika, oyunun hangi verileri işlediğini, reklam ortaklarımız Google AdMob ve Unity Ads'in hangi verileri topladığını ve haklarınızı açıklar.</p>
+<p class="meta">Son güncelleme: 11 Aralık 2026</p>
+<p class="lead">MotoLife (“Oyun”), Android için geliştirilmiş bir motosiklet sürüş oyunudur. Oyun, çevrimiçi özellikler (bulut kaydı, birincilik tablosu, hata ve performans raporu) için Google Firebase üzerinde çalışan kendi sunucusunu kullanır. Bu politika, oyunun hangi verileri işlediğini, reklam ortaklarımız Google AdMob ve Unity Ads'in hangi verileri topladığını ve haklarınızı açıklar.</p>
 
 <h2>1. Cihazınızda kalan veriler</h2>
 <table>
 <tr><th>Veri</th><th>Amaç</th></tr>
-<tr><td><strong>Oyun ilerlemesi ve ayarlar:</strong> kariyer ilerlemesi, oyun içi para, sahip olunan motosikletler, modifiyeler, kontrol düzeni, grafik/ses/dil ayarları.</td><td>Oyunu kaldığınız yerden sürdürmek. Yalnızca cihazınızda saklanır; bize gönderilmez.</td></tr>
+<tr><td><strong>Oyun ilerlemesi ve ayarlar:</strong> kariyer ilerlemesi, oyun içi para, sahip olunan motosikletler, modifiyeler, kontrol düzeni, grafik/ses/dil ayarları.</td><td>Oyunu kaldığınız yerden sürdürmek. Cihazınızda saklanır; Google ile giriş yaparsanız bulut kaydına da yedeklenir (bkz. bölüm 2).</td></tr>
 <tr><td><strong>Fotoğraf ve video kayıtları:</strong> oyun içinde aldığınız ekran görüntüleri ve kaydettiğiniz oyun videoları.</td><td>Yalnızca sizin isteğinizle cihazınızın galerisine (Pictures/MotoLife, Movies/MotoLife) kaydedilir. Bize yüklenmez; paylaşmak sizin elinizdedir.</td></tr>
 <tr><td><strong>Hata bildirimleri:</strong> oyun içi “hata bildir” özelliğiyle oluşturduğunuz ekran görüntüsü, yazdığınız not ve oyun durumu (konum, motor, kamera bilgisi).</td><td>Yalnızca cihazınızda saklanır; otomatik olarak gönderilmez.</td></tr>
 <tr><td><strong>Hareket sensörleri:</strong> jiroskop/ivmeölçer (jiroskopla direksiyon seçeneğini açarsanız).</td><td>Telefonu eğerek direksiyon kontrolü. Anlık kullanılır, kaydedilmez ve gönderilmez.</td></tr>
 </table>
 <p>Kişisel verilerinizi satmayız. Oyun konum (GPS), kamera, mikrofon veya rehber iznine ihtiyaç duymaz.</p>
 
-<h2>2. Reklamlar (Google AdMob ve Unity Ads)</h2>
+<h2>2. Çevrimiçi hizmetler (Google Firebase)</h2>
+<p>Çevrimiçi özellikler Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions) ile çalışır. Veriler Google'ın Avrupa'daki (europe-west1, Belçika) sunucularında, şifreli bağlantılarla işlenir.</p>
+<table>
+<tr><th>Veri</th><th>Amaç</th></tr>
+<tr><td><strong>Anonim hesap kimliği:</strong> oyun ilk açılışta, sizden bilgi istemeden rastgele bir kullanıcı kimliği oluşturur.</td><td>Çevrimiçi isteklerin hangi kurulumdan geldiğini ayırt etmek. Adınız veya e-postanız bu kimliğe bağlı değildir.</td></tr>
+<tr><td><strong>Google ile giriş (isteğe bağlı):</strong> Ayarlar → HESAP'tan giriş yaparsanız Google hesabınızın e-posta adresi, adı ve hesap kimliği.</td><td>İlerlemenizi hesabınıza bağlamak ve cihazlar arasında taşımak. Giriş zorunlu değildir.</td></tr>
+<tr><td><strong>Bulut kaydı:</strong> Google ile giriş yaptıysanız oyun ilerlemesi ve ayarlar (bölüm 1'deki oyun verileri), cihaz modeli ve kayıt zamanı.</td><td>İlerlemenizi yedeklemek ve başka cihazda geri yüklemek. Anonim hesaplarda ilerleme sunucuya yazılmaz.</td></tr>
+<tr><td><strong>Birincilik tablosu (isteğe bağlı):</strong> seçtiğiniz takma ad (nick), isteğe bağlı olarak girdiğiniz ad, seçtiğiniz ülke bayrağı, XP ve seviye.</td><td>Oyuncuları XP'ye göre sıralamak. <strong>Bu bilgiler tablodaki diğer oyunculara herkese açık olarak gösterilir.</strong> Gerçek adınızı girmek zorunda değilsiniz.</td></tr>
+<tr><td><strong>Hata ve performans raporu:</strong> oturum başına bir özet: cihaz modeli, ekran kartı, RAM miktarı, Android ve oyun sürümü, oyun sahnesi, kare hızı ve takılma sayıları, oyun içi hata mesajları ve önceki oturumun düzgün kapanıp kapanmadığı.</td><td>Çökme, donma ve performans sorunlarını bulup düzeltmek. Hesabınızla veya kimliğinizle eşleştirilmez; sunucuda yalnızca günlük toplamlar ve tekil hata kayıtları tutulur.</td></tr>
+</table>
+<p>Bu veriler reklam amacıyla kullanılmaz ve reklam ortaklarımızla paylaşılmaz. Google, Firebase hizmet sağlayıcısı olarak bu verileri bizim adımıza işler: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>3. Reklamlar (Google AdMob ve Unity Ads)</h2>
 <p>Oyun ücretsizdir ve ödüllü/geçiş reklamları göstermek için <strong>Google AdMob</strong> kullanır. AdMob, reklam göstermek, ölçmek, sıklığı sınırlamak ve sahtekârlığı önlemek amacıyla şu verileri toplayabilir:</p>
 <ul>
 <li>Reklam kimliği (Android Advertising ID) ve cihaz/uygulama bilgileri (model, işletim sistemi, dil, uygulama sürümü),</li>
@@ -45,44 +57,59 @@
 <p>Google'ın verileri nasıl kullandığı hakkında: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> ve <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Reklam kimliğinizi Android Ayarlar → Google → Reklamlar bölümünden sıfırlayabilir veya silebilirsiniz.</p>
 <p><strong>Unity Ads (Unity Technologies):</strong> Google AdMob reklamı bulunmadığında aynı ödüllü/geçiş reklamları Unity Ads üzerinden gösterilir. Unity Ads de reklam göstermek, ölçmek ve sahtekârlığı önlemek için yukarıdaki türde verileri (reklam kimliği, cihaz/uygulama bilgileri, IP adresi ve yaklaşık konum, reklam etkileşimleri) toplayabilir. Ayrıntılar: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>. Kişiselleştirilmiş reklamları Android reklam kimliği ayarlarından ve Unity reklamlarındaki gizlilik (i) düğmesinden sınırlayabilirsiniz.</p>
 
-<h2>3. Uygulama içi satın alma</h2>
+<h2>4. Uygulama içi satın alma</h2>
 <p>Oyunda gerçek parayla satın alma yoktur. Oyun içi para ve öğelerin gerçek bir parasal değeri yoktur.</p>
 
-<h2>4. Saklama süresi</h2>
+<h2>5. Saklama süresi</h2>
 <ul>
 <li>Cihazdaki oyun verileri, oyunu kaldırana veya uygulama verilerini temizleyene kadar cihazınızda kalır.</li>
 <li>Galeriye kaydedilen fotoğraf ve videolar siz silene kadar galerinizde kalır.</li>
+<li>Bulut kaydı ve Google hesabı bilgileri, hesabınızı silene kadar tutulur.</li>
+<li>Birincilik tablosu kaydı, hesabınızı silene kadar ya da 180 gün boyunca oyun oynanmazsa otomatik olarak silinene kadar tutulur.</li>
+<li>Hata raporları 30 gün görülmezse, günlük performans toplamları 120 gün sonra otomatik olarak silinir.</li>
 <li>Reklam verileri Google'ın ve Unity'nin kendi saklama politikalarına tabidir.</li>
 </ul>
 
-<h2>5. Haklarınız</h2>
-<p>6698 sayılı KVKK ve GDPR kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz. Sunucularımızda sizinle ilişkili kişisel veri tutmadığımız için oyun verilerinizi doğrudan cihazınızdan silebilirsiniz (bkz. <a href="../data-deletion/">Veri Silme</a>). Reklam verileri için reklam gizlilik seçeneklerini, Google'ın ve Unity'nin araçlarını kullanabilirsiniz. Diğer talepler için <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a> adresine yazın.</p>
+<h2>6. Haklarınız</h2>
+<p>6698 sayılı KVKK ve GDPR kapsamında verilerinize erişme, düzeltme, silme ve işlemeye itiraz etme haklarına sahipsiniz. Hesabınızı, bulut kaydınızı ve birincilik tablosu kaydınızı oyun içinden (Ayarlar → HESAP → Hesabı sil) ya da e-postayla silebilirsiniz; cihazdaki oyun verilerini doğrudan cihazınızdan silebilirsiniz (bkz. <a href="../data-deletion/">Veri Silme</a>). Reklam verileri için reklam gizlilik seçeneklerini, Google'ın ve Unity'nin araçlarını kullanabilirsiniz. Diğer talepler için <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a> adresine yazın.</p>
 
-<h2>6. Çocukların gizliliği</h2>
+<h2>7. Çocukların gizliliği</h2>
 <p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve bu yaştaki çocuklardan bilerek kişisel veri toplamayız.</p>
 
-<h2>7. Güvenlik</h2>
-<p>Oyun verileri cihazınızın uygulamaya özel depolama alanında tutulur. Reklam trafiği Google ve Unity tarafından şifreli bağlantılarla iletilir.</p>
+<h2>8. Güvenlik</h2>
+<p>Oyun verileri cihazınızın uygulamaya özel depolama alanında tutulur. Sunucuyla tüm iletişim şifreli (HTTPS) bağlantılarla yapılır; veritabanına yalnızca sunucu fonksiyonları erişebilir. Reklam trafiği Google ve Unity tarafından şifreli bağlantılarla iletilir.</p>
 
-<h2>8. Değişiklikler ve iletişim</h2>
+<h2>9. Değişiklikler ve iletişim</h2>
 <p>Bu politikayı güncelleyebiliriz; güncel sürüm her zaman bu sayfadadır. Sorularınız için: <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a>.</p>
 </div>
 <div class="blk" data-l="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: December 5, 2026</p>
-<p class="lead">MotoLife (the “Game”) is a motorcycle riding game for Android. The Game has no accounts, sign-in or registration and has no servers of its own. This policy explains what data the Game processes, what data our advertising partners Google AdMob and Unity Ads collect, and your rights.</p>
+<p class="meta">Last updated: December 11, 2026</p>
+<p class="lead">MotoLife (the “Game”) is a motorcycle riding game for Android. For its online features (cloud save, leaderboard, crash and performance reports) the Game uses its own server running on Google Firebase. This policy explains what data the Game processes, what data our advertising partners Google AdMob and Unity Ads collect, and your rights.</p>
 
 <h2>1. Data that stays on your device</h2>
 <table>
 <tr><th>Data</th><th>Purpose</th></tr>
-<tr><td><strong>Game progress and settings:</strong> career progress, in-game money, owned motorcycles, customizations, control layout, graphics/sound/language settings.</td><td>Letting you continue where you left off. Stored only on your device; never sent to us.</td></tr>
+<tr><td><strong>Game progress and settings:</strong> career progress, in-game money, owned motorcycles, customizations, control layout, graphics/sound/language settings.</td><td>Letting you continue where you left off. Stored on your device; if you sign in with Google it is also backed up to cloud save (see section 2).</td></tr>
 <tr><td><strong>Photos and video recordings:</strong> screenshots and gameplay videos you capture in the Game.</td><td>Saved to your device gallery (Pictures/MotoLife, Movies/MotoLife) only when you ask. Never uploaded to us; sharing is up to you.</td></tr>
 <tr><td><strong>Bug reports:</strong> the screenshot, your note and game state (position, motorcycle, camera) created with the in-game “report a bug” feature.</td><td>Stored only on your device; not sent automatically.</td></tr>
 <tr><td><strong>Motion sensors:</strong> gyroscope/accelerometer (if you turn on gyro steering).</td><td>Steering by tilting the phone. Used in real time, not stored or transmitted.</td></tr>
 </table>
 <p>We do not sell personal data. The Game does not need location (GPS), camera, microphone or contacts permissions.</p>
 
-<h2>2. Advertising (Google AdMob and Unity Ads)</h2>
+<h2>2. Online services (Google Firebase)</h2>
+<p>Online features run on Google Firebase (Firebase Authentication, Cloud Firestore, Cloud Functions). Data is processed on Google's servers in Europe (europe-west1, Belgium) over encrypted connections.</p>
+<table>
+<tr><th>Data</th><th>Purpose</th></tr>
+<tr><td><strong>Anonymous account ID:</strong> on first launch the Game creates a random user ID without asking you for any information.</td><td>Telling apart which installation an online request comes from. Your name or email is not linked to this ID.</td></tr>
+<tr><td><strong>Sign in with Google (optional):</strong> if you sign in from Settings → ACCOUNT, your Google account's email address, name and account ID.</td><td>Linking your progress to your account and moving it between devices. Signing in is not required.</td></tr>
+<tr><td><strong>Cloud save:</strong> if you signed in with Google, your game progress and settings (the game data in section 1), device model and save time.</td><td>Backing up your progress and restoring it on another device. Progress of anonymous accounts is not written to the server.</td></tr>
+<tr><td><strong>Leaderboard (optional):</strong> the nickname you choose, an optional name you enter, the country flag you pick, XP and level.</td><td>Ranking players by XP. <strong>This information is shown publicly to other players on the leaderboard.</strong> You do not have to enter your real name.</td></tr>
+<tr><td><strong>Crash and performance reports:</strong> one summary per session: device model, graphics chip, amount of RAM, Android and game version, game scene, frame rate and stutter counts, in-game error messages and whether the previous session closed normally.</td><td>Finding and fixing crashes, freezes and performance problems. Not matched to your account or identity; the server keeps only daily totals and unique error records.</td></tr>
+</table>
+<p>This data is not used for advertising and is not shared with our advertising partners. Google processes it on our behalf as the Firebase service provider: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+
+<h2>3. Advertising (Google AdMob and Unity Ads)</h2>
 <p>The Game is free and uses <strong>Google AdMob</strong> to show rewarded and interstitial ads. AdMob may collect the following data to serve and measure ads, limit frequency and prevent fraud:</p>
 <ul>
 <li>Advertising ID (Android Advertising ID) and device/app information (model, OS, language, app version),</li>
@@ -93,26 +120,29 @@
 <p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. You can reset or delete your advertising ID in Android Settings → Google → Ads.</p>
 <p><strong>Unity Ads (Unity Technologies):</strong> when no Google AdMob ad is available, the same rewarded/interstitial ads are shown through Unity Ads. Unity Ads may also collect the kinds of data listed above (advertising ID, device/app information, IP address and approximate location, ad interactions) to serve and measure ads and prevent fraud. Details: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>. You can limit personalized ads in your Android advertising ID settings and with the privacy (i) button shown in Unity ads.</p>
 
-<h2>3. In-app purchases</h2>
+<h2>4. In-app purchases</h2>
 <p>The Game has no real-money purchases. In-game money and items have no real monetary value.</p>
 
-<h2>4. Retention</h2>
+<h2>5. Retention</h2>
 <ul>
 <li>Game data stays on your device until you uninstall the Game or clear its app data.</li>
 <li>Photos and videos saved to your gallery stay there until you delete them.</li>
+<li>Cloud save and Google account information are kept until you delete your account.</li>
+<li>Your leaderboard entry is kept until you delete your account, or is removed automatically after 180 days without play.</li>
+<li>Crash reports are deleted automatically after 30 days without recurrence; daily performance totals after 120 days.</li>
 <li>Advertising data is subject to Google's and Unity's own retention policies.</li>
 </ul>
 
-<h2>5. Your rights</h2>
-<p>Under GDPR and Turkish data protection law (KVKK) you have the right to access, correct, delete and object to the processing of your data. Because we keep no personal data about you on any server, you can delete your game data directly on your device (see <a href="../data-deletion/">Data Deletion</a>). For advertising data, use the ad privacy options and Google's and Unity's tools. For other requests write to <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a>.</p>
+<h2>6. Your rights</h2>
+<p>Under GDPR and Turkish data protection law (KVKK) you have the right to access, correct, delete and object to the processing of your data. You can delete your account, cloud save and leaderboard entry in the Game (Settings → ACCOUNT → Delete account) or by email, and delete game data on your device directly on your device (see <a href="../data-deletion/">Data Deletion</a>). For advertising data, use the ad privacy options and Google's and Unity's tools. For other requests write to <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a>.</p>
 
-<h2>6. Children's privacy</h2>
+<h2>7. Children's privacy</h2>
 <p>The Game is not directed at children under 13 and we do not knowingly collect personal data from children of that age.</p>
 
-<h2>7. Security</h2>
-<p>Game data is kept in the app's private storage on your device. Ad traffic is transmitted by Google and Unity over encrypted connections.</p>
+<h2>8. Security</h2>
+<p>Game data is kept in the app's private storage on your device. All communication with the server uses encrypted (HTTPS) connections and only server functions can access the database. Ad traffic is transmitted by Google and Unity over encrypted connections.</p>
 
-<h2>8. Changes and contact</h2>
+<h2>9. Changes and contact</h2>
 <p>We may update this policy; the current version is always on this page. Questions: <a href="mailto:uspenar@gmail.com">uspenar@gmail.com</a>.</p>
 </div>
 </div></main>
